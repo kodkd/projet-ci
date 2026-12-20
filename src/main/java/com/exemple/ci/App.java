@@ -6,6 +6,6 @@ public class App {
     }
 
     public static void main(String[] args) {
-        System.out.println("Hello CI : " + new App().addition(2, 3));
+        System.out.println("Hello Jenkins CI : " + new App().addition(2, 3));
     }
 }
